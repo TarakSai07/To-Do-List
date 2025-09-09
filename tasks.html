@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Task List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 style="text-align:center;">📋 Your Task List</h1>
+
+  <div id="taskListArea"></div>
+
+  <!-- Back to Home Button -->
+  <div style="text-align:center; margin-top:20px;">
+    <button id="homeBtn" class="btn">🏠 Back to Home</button>
+  </div>
+
+  <script>
+    // --- Helper functions (re-used) ---
+    function getTasks() {
+      return JSON.parse(localStorage.getItem("tasks")) || [];
+    }
+
+    // --- Display tasks ---
+    function loadTasks() {
+      const taskListArea = document.getElementById("taskListArea");
+      const tasks = getTasks();
+
+      if (tasks.length === 0) {
+        taskListArea.innerHTML = "<p>No tasks yet! 🙃</p>";
+        return;
+      }
+
+      taskListArea.innerHTML = "<ul></ul>";
+      const ul = taskListArea.querySelector("ul");
+
+      tasks.forEach((task, index) => {
+        const li = document.createElement("li");
+        li.textContent = `${index + 1}. ${task.text}`;
+
+        if (task.done) {
+          li.classList.add("done");
+        }
+
+        ul.appendChild(li);
+      });
+    }
+
+    // Load tasks on page load
+    document.addEventListener("DOMContentLoaded", loadTasks);
+
+    // Redirect back to home
+    document.getElementById("homeBtn").addEventListener("click", () => {
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+.listheader-section{
+    background-color:pink;
+    padding: 10px;
+    text-align: center;
+}
+ button a{
+  text-decoration: none;
+  color: white;
+}
+.listheading-contentsection{
+    padding: 10px;
+    text-align: center;
+    background-color: lightgray;
+    border-radius: 10px;
+    color: white;
+}
+.taskcontainers{
+    background-color: lightgray;
+    border-radius: 20px;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+}
+#about{
+    background-color: gainsboro;
+    border-radius: 10px;
+    text-align: center;
+    padding : 10px;
+}
+#contact{
+    background-color: gainsboro;
+    border-radius: 10px;
+    text-align: center;
+    margin : 10px;
+}
+#contactForm{
+    margin : auto;
+}
+footer{
+    background-color: hsl(0, 0%, 80%);
+    margin-top: 10px;
+    text-align: center;   
+}
+#scrollTopBtn{
+    padding: 5px;
+    border-radius: 20px;
+    border: 2px solid gray;
+}
+
+/* Light theme (default) */
+body {
+  background: #ffffff;
+  color: #222;
+  transition: 0.3s, color 0.3s;
+}
+
+/* Dark theme (activated when .dark-mode is added to body) */
+body.dark-mode {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+
+/* Task list area */
+#taskListArea {
+  margin: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+#taskListArea ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#taskListArea li {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  background: #f8d7da; /* default red (pending) */
+}
+
+/* Green for completed tasks */
+#taskListArea li.done {
+  background: #d4edda !important;
+  color: green;
+}

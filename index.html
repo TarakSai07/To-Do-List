@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>TO-DO-LIST</title>
+</head>
+<body>
+    <!--header section-->
+   <header class="listheader-section">
+    <h1>To-Do-List</h1>
+   </header>
+    
+   <!--navbar section-->
+   <div class="container-fluid">
+ <nav class="navbar bg-body-tertiary">
+    <button class="btn btn-primary" type="button"><a href="index.html">HOME</a></button>
+    <button class="btn btn-primary" type="button" id="ListTasksbtn">TASKS LIST</button>   
+    <button class="btn btn-secondary" type="button"><a href="#about">ABOUT</a></button>
+    <button class="btn btn-secondary" type="button"><a href="#contact">CONTACT US</a></button>
+    <button class="btn btn-outline" type="button" id="darkModeToggle">🌙</a></button>
+</nav>
+    </div>
+
+    <!--hero or content section-->
+    <div class="container-fluid">
+        <h1 class="listheading-contentsection">Welcome To Your Daily Tasks And Ideas</h1>
+    </div>
+    <div class="container-fluid">
+    <div class="taskcontainers">
+      <h3>&#10133 Add new tasks</h3>
+      <p>Add directly your tasks by clicking the below AddTask button.</p>
+      <button type="button" id="AddTaskbtn" class="btn btn-outline-primary">AddTask</button>
+    </div>
+    <div class="taskcontainers">
+      <h3>&#9997 Edit existing tasks</h3>
+      <p>If you want to edit your or change your content of tasks you can go through click of below EditTask button.</p>
+      <button type="button" id="EditTaskbtn" class="btn btn-outline-primary">EditTask</button>
+    </div>
+    <div class="taskcontainers">
+      <h3>&#10060 Delete tasks</h3>
+      <p>If you unneed and want to delete you tasks or all tasks you can through click of below DelteTask button.</p>
+    <button type="button" id="DeleteTaskbtn" class="btn btn-outline-primary">DeleteTask</button>
+    </div>
+    <div class="taskcontainers">
+     <h3>&#9989 Mark tasks as completed</h3>
+     <p>When your tasks done, then you can put it aside of complete simply you can go with this button and marks as complete your individual and every task.</p>
+     <button type="button" id="MarkTaskbtn" class="btn btn-outline-primary">MarkTask</button>
+    </div>
+    </div>
+
+
+    <!--about section-->
+    <div class="container-fluid">
+    <section id="about">
+  <h2>About This To-Do List App</h2>
+  <p>
+    This To-Do List application is designed to help you organize your daily tasks efficiently. 
+    You can easily add, edit, delete, and mark tasks as completed. 
+    The app also saves your tasks in your browser's local storage, 
+    so your to-dos remain even after refreshing or closing the page.
+  </p>
+  <p>
+    Whether you're managing personal goals, work tasks, or study schedules, 
+    this simple tool helps you stay productive and focused.
+  </p>
+</section>
+</div>
+
+<!--contact us section-->
+<div class="container-fluid">
+  <section id="contact" class="py-5">
+    <h2 class="mb-3">Contact Us</h2>
+    <p>
+      Have any feedback or suggestions about this To-Do List app? 
+      Fill out the form below and I'll get back to you soon.
+    </p>
+
+    <form id="contactForm" class="w-75">
+      <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label"><b>Email</b></label>
+        <input 
+          type="email" 
+          class="form-control" 
+          id="emailLabel" 
+          placeholder="name@example.com" 
+          required>
+      </div>
+
+      <div class="mb-3">
+        <label for="exampleFormControlTextarea1" class="form-label"><b>Message</b></label>
+        <textarea 
+          class="form-control" 
+          id="messageLabel" 
+          rows="3" 
+          placeholder="Write your message here..."
+          ></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+</div>
+
+
+<!--footer section-->
+  <footer>
+    <p>&copy; 2025 My Personal Blog <b>By Tarak</b>. All rights reserved.</p>
+    <button id="scrollTopBtn">⬆ Top</button>
+  </footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
